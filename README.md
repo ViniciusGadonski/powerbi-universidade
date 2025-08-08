@@ -16,11 +16,18 @@ Este projeto foi desenvolvido com o objetivo de analisar dados educacionais de u
 
 ## 🖼️ Exemplos de Visualizações
 
-*Adicione aqui imagens do relatório, caso desejar.*
+### 📊 Capa do Relatório
+![Capa](imagens/Capa.png)
 
-## 📁 Arquivo
+### 🏫 Visão dos Campus
+![Campus](imagens/Campus.png)
 
-- [`Power Bi Universidade.pbix`](./Power%20Bi%20Universidade.pbix)
+### 👨‍🎓 Perfil dos Alunos
+![Alunos](imagens/Aluno.png)
+
+### 💰 Análise Financeira
+![Financeiro](imagens/Financeiro.png)
+
 
 ## 👤 Autor
 
