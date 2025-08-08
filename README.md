@@ -17,16 +17,17 @@ Este projeto foi desenvolvido com o objetivo de analisar dados educacionais de u
 ## 🖼️ Exemplos de Visualizações
 
 ### 📊 Capa do Relatório
-![Capa](imagens/Capa.png)
+![Capa](images/Capa.png)
 
 ### 🏫 Visão dos Campus
-![Campus](imagens/Campus.png)
+![Campus](images/Campus.png)
 
 ### 👨‍🎓 Perfil dos Alunos
-![Alunos](imagens/Aluno.png)
+![Alunos](images/Aluno.png)
 
 ### 💰 Análise Financeira
-![Financeiro](imagens/Financeiro.png)
+![Financeiro](images/Financeiro.png)
+
 
 
 ## 👤 Autor
